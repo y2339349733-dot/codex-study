@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Wide Template</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage" aria-label="16:9 作品集模板">
+      <section class="canvas">
+        <header class="topbar">
+          <a class="brand" href="#" aria-label="Portfolio home">
+            <span class="brand-mark"></span>
+            <span>Yun Studio</span>
+          </a>
+          <nav class="nav" aria-label="主要导航">
+            <a href="#work">作品</a>
+            <a href="#profile">简介</a>
+            <a href="#contact">联系</a>
+          </nav>
+          <a class="mail" href="mailto:hello@example.com">hello@example.com</a>
+        </header>
+
+        <section class="hero" id="profile">
+          <div class="hero-copy">
+            <p class="eyebrow">Selected Works / 2026</p>
+            <h1>视觉设计师<br />作品集模板</h1>
+            <p class="intro">
+              为品牌、界面与内容系统构建清爽而有力度的视觉叙事。保留足够留白，让项目本身成为焦点。
+            </p>
+            <div class="meta-row" aria-label="作品集信息">
+              <span>Brand Identity</span>
+              <span>UI Direction</span>
+              <span>Editorial</span>
+            </div>
+          </div>
+
+          <div class="visual-wrap" aria-label="作品集封面视觉">
+            <img src="assets/portfolio-visual.png" alt="抽象的清爽作品集封面视觉" />
+            <div class="project-card active" data-project="0">
+              <span>01</span>
+              <strong>Aural Grid</strong>
+              <small>Identity System</small>
+            </div>
+            <div class="floating-note">
+              <span>Role</span>
+              <strong>Art Direction</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="work-strip" id="work" aria-label="精选作品">
+          <button class="work-item is-active" type="button" data-index="0">
+            <span class="work-no">01</span>
+            <span class="work-title">Aural Grid</span>
+            <span class="work-type">Identity</span>
+          </button>
+          <button class="work-item" type="button" data-index="1">
+            <span class="work-no">02</span>
+            <span class="work-title">Clear Bank</span>
+            <span class="work-type">Interface</span>
+          </button>
+          <button class="work-item" type="button" data-index="2">
+            <span class="work-no">03</span>
+            <span class="work-title">Paper Moon</span>
+            <span class="work-type">Editorial</span>
+          </button>
+        </section>
+
+        <aside class="side-panel" id="contact" aria-label="项目摘要">
+          <p>Featured Case</p>
+          <h2 id="case-title">Aural Grid</h2>
+          <span id="case-desc">以秩序网格和轻材质构建音乐节品牌系统，适合展示完整 VI、海报和延展物料。</span>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
